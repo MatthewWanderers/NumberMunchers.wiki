@@ -22,7 +22,7 @@ Players will play as a muncher hopping from space to space munching multiples, f
    * starting difficulty level?
 * Board 
    * will be made of a grid of 5 x 6
-   * will randomly generate according to rules and difficulty level
+   * will randomly seed according to rules
    * see wireframe
 * Muncher
    * Users will navigate a 'Muncher' around the board to munch numbers that fit the rules
@@ -37,10 +37,24 @@ Players will play as a muncher hopping from space to space munching multiples, f
 ## Wireframes
 
 ## Timeline
-Monday 4/16 - 
+Monday 4/16 
+   * speed run canvas tutorials
+      * how to access and manipulate sprites
+      * how to assign keyboard commands to actions
+      * how to add sound on events
+   * Canvas skeleton needed by end of day, with sprites and drawing instructions
+Tuesday 4/17
+   * figure out game logic in Javascript
+      * what to keep track of
+      * how to listen to Canvas and tell it to update
+   * Game skeleton needed by end of day
+Wednesday 4/18
+   * build menu
+   * figure out how to use settings to adjust game seed
+   * prettify everything
+   * keep working on game logic and ensure game is loading to menu on page arrival 
+   * weed out bugs
+Thursday 4/19
+   * add sound effects for menu, background, muncher, troggle, etc. Tie into event
+   * final touches to visual components
 
-Is it a good idea?
-Why are you interested in this project?
-What value does this project provide to a broader audience?
-What is interesting technically about this project?
-Think about how you would describe this project to the recruiter: What story would you tell?
