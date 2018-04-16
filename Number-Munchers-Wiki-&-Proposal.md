@@ -36,6 +36,8 @@ Players will play as a muncher hopping from space to space munching multiples, f
    * Web Audio API
 ## Wireframes
 
+![](https://github.com/MatthewWanderers/NumberMunchers/blob/master/NumberuncherWireframe.png)
+
 ## Timeline
 Monday 4/16 
    * speed run canvas tutorials
