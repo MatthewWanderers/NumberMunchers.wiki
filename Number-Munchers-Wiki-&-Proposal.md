@@ -47,7 +47,6 @@ Players will play as a muncher hopping from space to space munching multiples, f
       * keep track of:
          * Score
          * Rule
-            
             * use info here to tell tiles how to generate
          * generate Muncher on random space
          * generate tiles on every other space
