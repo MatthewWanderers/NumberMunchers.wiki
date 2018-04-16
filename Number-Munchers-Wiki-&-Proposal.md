@@ -34,12 +34,43 @@ Players will play as a muncher hopping from space to space munching multiples, f
 ## Technologies
    * Canvas
    * Web Audio API
+   * HTML
+   * CSS
+
 ## Wireframes
 
 ![](https://github.com/MatthewWanderers/NumberMunchers/blob/master/NumberuncherWireframe.png)
 
 ## Timeline
-#### Monday 4/16 
+#### Monday 4/16
+   * JavaScript:
+      * keep track of:
+         * Score
+         * Rule
+            
+            * use info here to tell tiles how to generate
+         * generate Muncher on random space
+         * generate tiles on every other space
+         * Tiles
+            * value
+            * boolean: fits rule?
+            * location
+         * Null piece
+         * Muncher
+            * location
+            * lives left
+            * 
+         * Troggle(s)
+            * location
+            * generate based on level/time
+            * pathfinding
+      * how to listen to Canvas and tell it to update
+   * Game skeleton needed by end of day
+   * figure out best way to store and access sprites in Canvas
+
+
+#### Tuesday 4/17
+* figure out best way to store and access sprites
    * speed run canvas tutorials
       * how to access and manipulate sprites
       * how to assign keyboard commands to actions
@@ -47,24 +78,12 @@ Players will play as a muncher hopping from space to space munching multiples, f
    * Canvas skeleton needed by end of day, with sprites and drawing instructions
 
 
-#### Tuesday 4/17
-   * JavaScript:
-      * keep track of:
-         * 
-      * how to listen to Canvas and tell it to update
-   * Game skeleton needed by end of day
-   * figure out best way to store and access sprites
-
-
 #### Wednesday 4/18
-   * build menu
-   * figure out how to use settings to adjust game seed
    * prettify everything
-   * keep working on game logic and ensure game is loading to menu on page arrival 
-   * weed out bugs
+   * keep working on game logic and make sure canvas renders on update of state
 
 
 #### Thursday 4/19
-   * add sound effects for menu, background, muncher, troggle, etc. Tie into event
-   * final touches to visual components
+   * add sound effects for menu, background, muncher, troggle, etc.
+   * make sure page is pretty and inviting on load
 
